@@ -1,6 +1,7 @@
 # In-store menu boards (`site/screens/`)
 
-The three TVs in the store each have a XOGO Mini that plays a URL asset. The
+The three TVs in the store each have a player that opens a URL: a XOGO Mini today, and
+the Fields Boards app on an onn 4K Pro box once that pilot works (`player/README.md`). The
 URL is a page here that draws the board live: the grass loop as a background
 video, the menu on top. It replaces the baked 4K videos from fields-digital-menu,
 so a menu change is a JSON edit and a push, not a re-bake and a hand-off.
@@ -16,7 +17,8 @@ public): `X-Robots-Tag: noindex` in `site/_headers` and the robots meta tag keep
 pages out of search. They aren't in `sitemap.xml`, and deliberately not in
 `robots.txt` either: a `Disallow` would advertise the path and hide the noindex
 from crawlers. To change the code: `CODE` in `tools/build-screens.py`, the
-`/screens/<code>/*` block in `site/_headers`, and the URLs in XOGO.
+`/screens/<code>/*` block in `site/_headers`, and the URLs in XOGO (or `BASE` in
+`player/src/com/fieldsbowls/boards/Boards.java`, then a new APK on each box).
 
 ## Changing the menu
 

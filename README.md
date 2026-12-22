@@ -32,12 +32,13 @@ website/
 │   ├── build-logo.py
 │   ├── build-signage.py
 │   └── stamp-assets.py
+├── player/            ← Fields Boards, the Android TV app that shows a board on each TV
 └── docs/
     ├── video-prep.md  ← how to prep the hero clip, and why
     ├── palette.md     ← brand colours + how the page uses them
     ├── motion.md      ← the intro choreography, and why there's no library
     ├── signage.md     ← the looping video for screens in the space
-    ├── screens.md     ← the live in-store menu board pages (XOGO URLs)
+    ├── screens.md     ← the live in-store menu board pages (XOGO / player URLs)
     └── hosting.md     ← Porkbun + Cloudflare runbook, and the launch checklist
 ```
 
